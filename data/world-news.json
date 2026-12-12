@@ -1,11 +1,23 @@
 {
-  "updated_at": "2026-12-10 23:22 UTC",
+  "updated_at": "2026-12-12 22:37 UTC",
   "headlines": [
     {
-      "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "description": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-      "published": "Thu, 10 Dec 2026 23:20:10 GMT"
+      "title": "Belgium's prime minister resigns after failed budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+      "description": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+      "published": "Sat, 12 Dec 2026 19:03:04 GMT"
+    },
+    {
+      "title": "UK economy stalls in October but overall growth robust",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "description": "The economy failed to grow in October, which was weaker than analysts had expected.",
+      "published": "Fri, 11 Dec 2026 10:07:51 GMT"
+    },
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "description": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+      "published": "Fri, 11 Dec 2026 13:53:36 GMT"
     },
     {
       "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
@@ -18,18 +30,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
       "description": "US inflation eased slightly in November due to lower petrol prices.",
       "published": "Thu, 10 Dec 2026 14:37:50 GMT"
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-      "description": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-      "published": "Wed, 09 Dec 2026 21:02:37 GMT"
-    },
-    {
-      "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-      "description": "Other personal information including names and dates of birth was compromised in the incident.",
-      "published": "Wed, 09 Dec 2026 19:19:54 GMT"
     }
   ]
 }
