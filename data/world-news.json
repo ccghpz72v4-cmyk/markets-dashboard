@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-16 02:34 UTC",
+  "updated_at": "2026-12-16 17:34 UTC",
   "headlines": [
+    {
+      "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+      "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+      "description": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
+      "published": "Wed, 16 Dec 2026 09:11:30 GMT"
+    },
+    {
+      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "description": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+      "published": "Wed, 16 Dec 2026 14:30:12 GMT"
+    },
     {
       "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
       "url": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
@@ -18,18 +30,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
       "description": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
       "published": "Tue, 15 Dec 2026 14:06:38 GMT"
-    },
-    {
-      "title": "US signs trade deals with Vietnam and India at G20",
-      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-      "description": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-      "published": "Tue, 15 Dec 2026 04:05:57 GMT"
-    },
-    {
-      "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-      "description": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-      "published": "Mon, 14 Dec 2026 12:31:22 GMT"
     }
   ]
 }
